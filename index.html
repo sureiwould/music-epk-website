@@ -27,8 +27,8 @@
     <meta property="og:type" content="website">
 
     <link rel="stylesheet" href="css/styles.css">
-    <script src="js/audioscript.js" defer>
-    </script>
+    <script src="js/audioscript.js" defer></script>
+    <script src="js/video.js" defer></script>
 </head>
 
 <body>
@@ -189,28 +189,19 @@
 
 
     <!-- Featured Performance Section -->
-    <section id="featured-performance">
+<section id="featured-performance">
+    <h2>Featured Performance</h2>
 
-        <h2>Featured Performance</h2>
+    <div class="featured-video" id="video-container">
+        <button id="load-video" type="button">
+            Play Kevin Sclar’s performance at Southern Grill
+        </button>
+    </div>
 
-        <div class="featured-video">
-
-            <iframe
-                src="https://www.youtube.com/embed/yyOtPP6tScU"
-                title="Kevin Sclar playing at Southern Grill"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen>
-            </iframe>
-
-        </div>
-
-        <a href="performances.html" class="section-link">
-            View More Performances &rarr;
-        </a>
-
-    </section>
+    <a href="performances.html" class="section-link">
+        View More Performances &rarr;
+    </a>
+</section>
 
 </main>
 
