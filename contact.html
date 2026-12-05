@@ -48,7 +48,9 @@
         </p>
 
         <!-- Contact form connected to Formspree -->
-        <form action="https://formspree.io/f/xrpkznbl" method="post">
+        <form id="contact-form"
+            action="https://formspree.io/f/xrpkznbl"
+            method="post">
 
             <label for="full-name">Full Name</label>
             <input type="text" id="full-name"
@@ -98,6 +100,7 @@
             </p>
 
             <button type="submit">Send Inquiry</button>
+            <p id="form-status" role="status" aria-live="polite"></p>
 
         </form>
 
